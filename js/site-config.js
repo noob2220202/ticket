@@ -41,6 +41,8 @@
       owner: '장규원', phone: '010-8173-4772',
       bizName: 'TM 상품권', bizRegNo: '551-98-00301', bizAddress: '서울특별시 구로구 새말로 97',
     },
+    // 사이트 19: 투데이 상품권 (복드림과 같은 사업자번호/주소, 상호만 변경)
+    'todayticket.store': { owner: '박정규', phone: '010-5656-6483', bizName: '투데이 상품권' },
     // 사이트 18: TM 상품권 서브도메인, 대표자 김요한
     'no1.tm-ticket.store': {
       owner: '김요한', phone: '010-2623-5643',

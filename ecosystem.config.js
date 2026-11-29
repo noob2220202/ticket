@@ -133,7 +133,7 @@ module.exports = {
       env: { NODE_ENV: "production", PORT: 9032 },
     },
     {
-      // 사이트 19: (도메인 대기) 투데이 상품권 (대표자 박정규, 010-5656-6483)
+      // 사이트 19: todayticket.store 투데이 상품권 (대표자 박정규, 010-5656-6483)
       // 복드림과 같은 사업자번호/주소, 상호만 "투데이 상품권".
       name: "bokdream-ticket-shop-19",
       script: "server/index.js",
