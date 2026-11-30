@@ -134,7 +134,7 @@ module.exports = {
     },
     {
       // 사이트 19: todayticket.store 투데이 상품권 (대표자 박정규, 010-5656-6483)
-      // 복드림과 같은 사업자번호/주소, 상호만 "투데이 상품권".
+      // 사업자등록번호 649-92-01793, 대구광역시 중구 동성로 25, 900-20호.
       name: "bokdream-ticket-shop-19",
       script: "server/index.js",
       cwd: __dirname,
