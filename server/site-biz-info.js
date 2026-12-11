@@ -11,6 +11,8 @@ const DEFAULT_BIZ = {
 // PORT -> 오버라이드(사업자등록증이 따로 있는 사이트만 등록). 지금은 전부 기본값.
 // 예: 9025: { bizName: '...', bizRegNo: '...', bizAddress: '...' },
 const BIZ_BY_PORT = {
+  // 사이트 20 tp-ticket.store (태평상품권, 박소희)
+  9034: { bizName: '태평상품권', bizRegNo: '623-70-00295', bizAddress: '경기도 성남시 수정구 성남대로1258번길 5-12, 2층' },
   // 사이트 19 todayticket.store (투데이 상품권, 대표자 박정규)
   9033: { bizName: '투데이 상품권', bizRegNo: '649-92-01793', bizAddress: '대구광역시 중구 동성로 25, 900-20호(동성로2가)' },
   // tm-ticket.store (TM 상품권, 대표자 장규원)

@@ -140,5 +140,13 @@ module.exports = {
       cwd: __dirname,
       env: { NODE_ENV: "production", PORT: 9033 },
     },
+    {
+      // 사이트 20: tp-ticket.store 태평상품권 (박소희, 010-8164-9211)
+      // 사업자등록증 기준: 623-70-00295, 경기도 성남시 수정구 성남대로1258번길 5-12, 2층.
+      name: "bokdream-ticket-shop-20",
+      script: "server/index.js",
+      cwd: __dirname,
+      env: { NODE_ENV: "production", PORT: 9034 },
+    },
   ],
 };
